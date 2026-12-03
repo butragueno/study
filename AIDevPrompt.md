@@ -1054,7 +1054,7 @@ ARCHITECTURE.md
 
 现在，我已经完成了项目需求分析、架构设计及相关技术文档的编写和审核。
 
-目前项目已有以下七份正式文档：
+目前项目已有以下的正式文档：
 
 - `docs/REQUIREMENTS.md`
 - `docs/ARCHITECTURE.md`
